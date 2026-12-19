@@ -1,7 +1,5 @@
 {
   "name": "service-a",
   "private": true,
-  "dependencies": {
-    "libX": "1.8.3"
-  }
+  "dependencies": {}
 }
